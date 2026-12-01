@@ -60,7 +60,7 @@ jobs:
         with:
           name: Cape-Town-Rentals-Debug-Test
           path: android/app/build/outputs/apk/debug/app-debug.apk
-          retention-days: 14
+          retention-days: 1
       - name: Check release signing secrets
         id: signing
         env:
